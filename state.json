@@ -1,10 +1,12 @@
 {
-  "updated_at": "2026-12-04T08:13:08.054917+09:00",
+  "updated_at": "2026-12-04T21:25:56.514741+09:00",
   "channels": {
     "UC2wNInNjPGbj-dSucmp9qYQ": {
       "subs": 64,
       "views": 1182,
       "videos": {
+        "s6hTPBwFmKo": 8,
+        "JKeFUJLkRCg": 0,
         "StXUxPF1cwo": 1182
       }
     },
@@ -25,35 +27,35 @@
       }
     },
     "UCApZQ16CAbh9eYlEjgVdlKg": {
-      "subs": 916,
-      "views": 140590,
+      "subs": 925,
+      "views": 142028,
       "videos": {
-        "b87sM7Z43O8": 1411,
-        "WmtpWdXm5gA": 41,
+        "BuRvtCyY2yk": 1327,
+        "b87sM7Z43O8": 1413,
+        "WmtpWdXm5gA": 45,
         "J1yYQf0_tDM": 479,
-        "AO0_MSERWWg": 132,
+        "AO0_MSERWWg": 133,
         "ymR8dSaMjqk": 41,
         "VL4QtYwkQWc": 1478,
         "fAYNV4b-ybc": 1269,
         "EOhbowB0zjA": 7242,
-        "cizfBU_x7oQ": 189,
-        "vytsIqprkLo": 1519
+        "cizfBU_x7oQ": 191
       }
     },
     "UCiZ_mFB9LaOgC9xNxvS3SPg": {
       "subs": 76,
-      "views": 83609,
+      "views": 83607,
       "videos": {
-        "hj6toikN0Io": 1045,
-        "xmHFKYG8gHM": 1264,
-        "W4WDHEJar2A": 1420,
-        "3icG2_eYBY4": 1086,
+        "JOFuPgrT8r0": 1001,
+        "hj6toikN0Io": 1053,
+        "xmHFKYG8gHM": 1277,
+        "W4WDHEJar2A": 1417,
+        "3icG2_eYBY4": 1087,
         "ikb1V2AMOhA": 1655,
         "ZOWDoSPyiEw": 1556,
         "6ohmNjQnbF0": 1454,
         "a6mMdxd1aWo": 1092,
-        "ck9MWwwKe3E": 1024,
-        "LaYZCJnEmn8": 1788
+        "ck9MWwwKe3E": 1024
       }
     }
   }
